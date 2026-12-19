@@ -11,7 +11,6 @@ tags:
   - agents
   - career
 ---
-# 100 Days of AI Engineering
 ## Dashboard
 
 | Module                 | Days   | Status |

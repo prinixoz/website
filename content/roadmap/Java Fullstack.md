@@ -1,5 +1,3 @@
-# Java Fullstack
-
 ## 1. Java Fundamentals
 
 - [ ] What is a Programming Language
