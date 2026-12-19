@@ -1,6 +1,5 @@
 # Python Mastery Roadmap
 
-**Progress:** 9/28 completed
 
 ---
 

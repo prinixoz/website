@@ -11,15 +11,7 @@ tags:
   - agents
   - career
 ---
-
 # 100 Days of AI Engineering
-
-- [ ] Complete all 100 days
-- [ ] Complete practical exercises
-- [ ] Build 2–3 excellent portfolio projects
-- [ ] Complete 100 interview questions
-- [ ] Deploy at least 2 real AI applications
-
 ## Dashboard
 
 | Module                 | Days   | Status |
@@ -36,6 +28,8 @@ tags:
 # Module 1 — LLM Fundamentals
 
 **Duration:** Days 1–6
+
+**Goal:** Understand how LLMs work, their limitations, cost, latency and model selection.
 
 ## Day 01 — What an LLM Does
 
